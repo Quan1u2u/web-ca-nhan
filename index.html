@@ -182,6 +182,9 @@ body.noscroll{overflow:hidden}
 .connect{display:flex;justify-content:space-between;align-items:center;gap:20px;flex-wrap:wrap;border-radius:22px;padding:28px;background:linear-gradient(120deg,color-mix(in srgb,var(--blue) 55%,var(--surface)),var(--surface));border:1px solid color-mix(in srgb,var(--blue) 60%,var(--line))}
 .connect h3{margin:0;font:800 clamp(22px,3vw,30px)/1.2 var(--display)}
 .connect p{margin:6px 0 0;font:400 13px var(--mono);color:color-mix(in srgb,var(--ink) 75%,transparent);overflow-wrap:anywhere}
+.connect p a{color:inherit;text-decoration:none}
+.connect p a:hover{color:var(--gold);text-decoration:underline}
+.connect .cta{margin-top:0}
 
 footer{border-top:1px solid var(--line);padding-block:28px 48px;font-size:13px;color:var(--muted)}
 footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
@@ -428,10 +431,16 @@ footer .mono{color:var(--code)}
     <div class="wrap">
       <div class="connect">
         <div>
-          <h3>Nhắn tin cho Quân</h3>
-          <p>facebook.com/quan.pham.916931</p>
+          <h3>Liên hệ Quân</h3>
+          <p><a href="https://www.facebook.com/quan.pham.916931/" target="_blank" rel="noopener">facebook.com/quan.pham.916931</a></p>
+          <p><a href="mailto:phamlmquan@gmail.com">phamlmquan@gmail.com</a></p>
+          <p><a href="tel:+84906636310">0906 636 310</a></p>
         </div>
-        <a class="btn primary" href="https://www.facebook.com/quan.pham.916931/" target="_blank" rel="noopener">Mở Facebook ↗</a>
+        <div class="cta">
+          <a class="btn primary" href="https://www.facebook.com/quan.pham.916931/" target="_blank" rel="noopener">Mở Facebook ↗</a>
+          <a class="btn" href="mailto:phamlmquan@gmail.com">Gửi email</a>
+          <a class="btn" href="tel:+84906636310">Gọi điện</a>
+        </div>
       </div>
     </div>
   </section>
