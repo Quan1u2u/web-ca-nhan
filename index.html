@@ -9,7 +9,17 @@
 <meta property="og:type" content="website">
 <meta property="og:title" content="Phạm Lê Minh Quân">
 <meta property="og:description" content="Đoàn × Chuyên Tin × Mật mã. Phó Bí thư Đoàn trường PTNK.">
-<meta property="og:image" content="img/t/khoitin.jpg">
+<meta property="og:url" content="https://web-ca-nhan.ptnk.workers.dev/">
+<meta property="og:locale" content="vi_VN">
+<meta property="og:image" content="https://web-ca-nhan.ptnk.workers.dev/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Khối chuyên Tin PTNK 2025–2028">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://web-ca-nhan.ptnk.workers.dev/">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="preload" as="image" href="img/avatar.webp" fetchpriority="high">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Person", "name": "Phạm Lê Minh Quân", "alternateName": ["Quân Phạm", "wil.quannpham"], "url": "https://web-ca-nhan.ptnk.workers.dev/", "image": "https://web-ca-nhan.ptnk.workers.dev/img/avatar.webp", "jobTitle": "Phó Bí thư Đoàn trường", "affiliation": {"@type": "EducationalOrganization", "name": "Trường Phổ thông Năng khiếu, ĐHQG-HCM"}, "knowsAbout": ["Mật mã học", "Mật mã dựa trên lưới", "Lập trình thi đấu"], "sameAs": ["https://www.facebook.com/quan.pham.916931/", "https://www.instagram.com/quanpham0603", "https://www.tiktok.com/@quanpham.ptnk", "https://beacons.ai/_wil.quannpham_"]}</script>
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -217,6 +227,26 @@ footer .mono{color:var(--code)}
   html{scroll-behavior:auto}
   .btn,a.tile{transition:none}
 }
+.log li.next{border-style:dashed;border-color:color-mix(in srgb,var(--blue-ink) 55%,var(--line))}
+.ref.next{background:color-mix(in srgb,var(--blue-ink) 18%,transparent);color:var(--blue-ink)}
+.certs{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.cert{margin:0;border:1px solid var(--line);border-radius:18px;background:var(--surface);overflow:hidden;display:flex;flex-direction:column}
+.cert .ph{border:0;border-radius:0;aspect-ratio:22/17;background:#fff}
+.cert .ph img{object-fit:contain}
+.cert figcaption{padding:14px 16px 16px;display:grid;gap:2px;border-top:1px solid var(--line)}
+.cert figcaption b{font-size:15.5px;line-height:1.35}
+.cert figcaption span{font:400 12px var(--mono);color:var(--muted)}
+.lb.single .lb-n{visibility:hidden}
+.socials{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+.socials a{font:500 12.5px var(--mono);padding:6px 12px;border-radius:999px;border:1px solid color-mix(in srgb,var(--ink) 25%,transparent);text-decoration:none}
+.socials a:hover{border-color:var(--gold);color:var(--gold)}
+@media (max-width:900px){.certs{grid-template-columns:repeat(2,1fr)}}
+@media (max-width:560px){
+  .pill{padding-left:6px}
+  .pill .brand{display:none}
+  .pill ul{flex:1;-webkit-mask-image:linear-gradient(90deg,#000 85%,transparent);mask-image:linear-gradient(90deg,#000 85%,transparent);padding-right:28px}
+  .certs{grid-template-columns:1fr}
+}
 </style>
 
 </head>
@@ -229,7 +259,9 @@ footer .mono{color:var(--code)}
         <li><a href="#vai-tro">Vai trò</a></li>
         <li><a href="#hoat-dong">Hoạt động</a></li>
         <li><a href="#lab">Cipher Lab</a></li>
+        <li><a href="#chung-chi">Chứng chỉ</a></li>
         <li><a href="#khoanh-khac">Khoảnh khắc</a></li>
+        <li><a href="#lien-he">Liên hệ</a></li>
       </ul>
       <a class="fb" href="https://www.facebook.com/quan.pham.916931/" target="_blank" rel="noopener">Facebook ↗</a>
     </nav>
@@ -254,7 +286,7 @@ footer .mono{color:var(--code)}
       <aside class="idcard" aria-label="Thẻ định danh">
         <div class="idcard-in">
           <div class="id-top">
-            <img src="img/avatar.jpg" alt="Phạm Lê Minh Quân trong áo đồng phục lớp">
+            <img width="480" height="480" fetchpriority="high" src="img/avatar.webp" alt="Phạm Lê Minh Quân trong áo đồng phục lớp">
             <div class="t">
               <small>ĐOÀN VIÊN</small>
               <b>Phạm Lê Minh Quân</b>
@@ -266,7 +298,7 @@ footer .mono{color:var(--code)}
             <div><span>Chức vụ</span><b>Phó Bí thư Đoàn trường</b></div>
             <div><span>Trường</span><b>Phổ thông Năng khiếu</b></div>
             <div><span>Chuyên</span><b>Tin học</b></div>
-            <div><span>Dự án</span><b>Turtle Up Project</b></div>
+            <div><span>Khoá</span><b>2025–2028</b></div>
           </div>
           <div class="id-cipher"><small>Caesar +3 của tên</small><span id="id-cipher">Sdkp Oh Plqk Txdq</span></div>
         </div>
@@ -291,12 +323,12 @@ footer .mono{color:var(--code)}
         <div class="tile t-tin">
           <div class="tag">TIN HỌC</div>
           <h3>Chuyên Tin</h3>
-          <p>Học chuyên Tin tại Phổ thông Năng khiếu, ĐHQG-HCM.</p>
+          <p>Khối chuyên Tin 2025–2028, Phổ thông Năng khiếu. Từng tham gia UIT Algo Bootcamp.</p>
         </div>
         <a class="tile t-mm" href="#lab">
           <div class="tag">MẬT MÃ</div>
           <h3>Nghiên cứu mật mã học</h3>
-          <p>Mã hoá, hàm băm, chữ ký số.</p>
+          <p>Mật mã dựa trên lưới (LWE), hậu lượng tử. Khoá Lattice-based Cryptography tại HCMUS.</p>
           <div class="hash"><small>SHA-256("PTNK")</small><span id="mm-hash">…</span></div>
           <div class="go">Mở Cipher Lab →</div>
         </a>
@@ -323,10 +355,10 @@ footer .mono{color:var(--code)}
     <div class="wrap">
       <div class="sec-head"><span class="path">~/hoat-dong</span><h2>Hành trình hoạt động</h2><span class="sec-note">Theo mục Giới thiệu trên Facebook</span></div>
       <ol class="log">
+        <li class="next"><div class="when"><span class="ref next">NEXT</span><br>2027</div><div><div class="role">Trưởng Ban Tổ chức</div><div class="org">Lễ hội truyền thống khối Tin 2027</div></div></li>
         <li class="now"><div class="when"><span class="ref">HEAD</span><br>25/10/2026 → nay</div><div><div class="role">Phó Bí thư Đoàn trường</div><div class="org">Đoàn trường Phổ thông Năng khiếu, ĐHQG-HCM</div></div></li>
-        <li class="now"><div class="when"><span class="ref">HEAD</span><br>06/06/2026 → 12/12/2026</div><div><div class="role">Co-Founder &amp; Head CM</div><div class="org">Turtle Up Project · nhiệm kỳ kết thúc 12/12/2026</div></div></li>
-        <li class="now"><div class="when"><span class="ref">NEXT</span><br>2027</div><div><div class="role">Trưởng Ban Tổ chức</div><div class="org">Lễ hội truyền thống khối Tin 2027</div></div></li>
         <li class="now"><div class="when"><span class="ref">HEAD</span><br>30/09/2026 → nay</div><div><div class="role">Cố vấn</div><div class="org">CLB The Horizon · PTNK Reading Club</div></div></li>
+        <li><div class="when"><span class="ref dim">merged</span><br>06/06/2026 → 12/12/2026</div><div><div class="role">Co-Founder &amp; Head CM</div><div class="org">Turtle Up Project · hết nhiệm kỳ</div></div></li>
         <li><div class="when"><span class="ref dim">merged</span><br>02/11/2025 → 25/10/2026</div><div><div class="role">Uỷ viên Ban Chấp hành Đoàn trường</div><div class="org">Đoàn trường Phổ thông Năng khiếu, ĐHQG-HCM</div></div></li>
         <li><div class="when"><span class="ref dim">merged</span><br>10/2021 → 08/2026</div><div><div class="role">Thành viên Ban Chuyên môn</div><div class="org">Câu lạc bộ Vật Lý+ · THPT Chuyên Trần Đại Nghĩa</div></div></li>
         <li><div class="when"><span class="ref dim">merged</span><br>đã qua</div><div><div class="role">Cố vấn</div><div class="org">Màu Cảm Xúc</div></div></li>
@@ -344,6 +376,7 @@ footer .mono{color:var(--code)}
           <label><input type="radio" name="mode" value="xor"><span>XOR → hex</span></label>
           <label><input type="radio" name="mode" value="base64"><span>Base64</span></label>
           <label><input type="radio" name="mode" value="sha256"><span>SHA-256</span></label>
+          <label><input type="radio" name="mode" value="lwe"><span>LWE · PQC</span></label>
         </div>
         <div class="field">
           <label for="inp">Đầu vào <span style="text-transform:none;letter-spacing:0">(ví dụ, bạn sửa được)</span></label>
@@ -355,7 +388,7 @@ footer .mono{color:var(--code)}
             <input id="shift" type="range" min="1" max="25" value="3">
           </div>
           <div class="field" id="f-key" hidden>
-            <label for="key">Khoá</label>
+            <label for="key" id="key-lbl">Khoá</label>
             <input id="key" type="text" value="DOAN" spellcheck="false" autocomplete="off">
           </div>
           <div class="field" id="f-dir" style="flex:0 0 auto">
@@ -375,6 +408,17 @@ footer .mono{color:var(--code)}
     </div>
   </section>
 
+  <section id="chung-chi">
+    <div class="wrap">
+      <div class="sec-head"><span class="path">~/chung-chi</span><h2>Chứng chỉ</h2><span class="sec-note">Theo trang Beacons</span></div>
+      <div class="certs">
+        <figure class="cert"><button class="ph cert-ph" type="button" data-full="img/cert1.webp" aria-label="Xem lớn: Google Certified Educator Level 2"><img loading="lazy" width="600" height="464" decoding="async" src="img/t/cert1.webp" alt="Chứng chỉ Google Certified Educator Level 2"></button><figcaption><b>Google Certified Educator Level 2</b><span>Google for Education · 02/2026 – 02/2029</span></figcaption></figure>
+        <figure class="cert"><button class="ph cert-ph" type="button" data-full="img/cert2.webp" aria-label="Xem lớn: Google Certified Educator Level 1"><img loading="lazy" width="600" height="464" decoding="async" src="img/t/cert2.webp" alt="Chứng chỉ Google Certified Educator Level 1"></button><figcaption><b>Google Certified Educator Level 1</b><span>Google for Education · 02/2026 – 02/2029</span></figcaption></figure>
+        <figure class="cert"><button class="ph cert-ph" type="button" data-full="img/cert3.webp" aria-label="Xem lớn: Gemini Certified Student · University"><img loading="lazy" width="600" height="464" decoding="async" src="img/t/cert3.webp" alt="Chứng chỉ Gemini Certified Student · University"></button><figcaption><b>Gemini Certified Student · University</b><span>Google for Education · 2026</span></figcaption></figure>
+      </div>
+    </div>
+  </section>
+
   <section id="khoanh-khac">
     <div class="wrap">
       <div class="sec-head"><span class="path">~/khoanh-khac</span><h2>Khoảnh khắc</h2><span class="sec-note" id="count">29 ảnh</span></div>
@@ -386,35 +430,35 @@ footer .mono{color:var(--code)}
         <button type="button" class="chipbtn" data-f="khoitin" aria-pressed="false">Khối Tin</button>
       </div>
       <div class="grid" id="grid">
-          <figure data-cat="hocthuat"><button class="ph" type="button" data-full="img/p7.jpg"><img loading="lazy" src="img/t/p7.jpg" alt="Lattice-based Cryptography Course at HCMUS"><span class="cap">Lattice-based Cryptography Course at HCMUS</span></button></figure>
-          <figure data-cat="hocthuat"><button class="ph" type="button" data-full="img/p3.jpg"><img loading="lazy" src="img/t/p3.jpg" alt="UIT Algo Bootcamp tại VNG Campus"><span class="cap">UIT Algo Bootcamp tại VNG Campus</span></button></figure>
-          <figure data-cat="hocthuat"><button class="ph" type="button" data-full="img/p4.jpg"><img loading="lazy" src="img/t/p4.jpg" alt="Lễ khai mạc tập huấn thuật toán, UIT"><span class="cap">Lễ khai mạc tập huấn thuật toán, UIT</span></button></figure>
-          <figure data-cat="hocthuat"><button class="ph" type="button" data-full="img/p5.jpg"><img loading="lazy" src="img/t/p5.jpg" alt="Trại huấn luyện thuật toán"><span class="cap">Trại huấn luyện thuật toán</span></button></figure>
-          <figure data-cat="doan"><button class="ph" type="button" data-full="img/p8.jpg"><img loading="lazy" src="img/t/p8.jpg" alt="Đại hội đại biểu Đoàn trường"><span class="cap">Đại hội đại biểu Đoàn trường</span></button></figure>
-          <figure data-cat="doan"><button class="ph" type="button" data-full="img/got_style.jpg"><img loading="lazy" src="img/t/got_style.jpg" alt="Hội trại truyền thống · cuộc thi PTNK&#x27;s Got Style 2026"><span class="cap">Hội trại truyền thống · cuộc thi PTNK&#x27;s Got Style 2026</span></button></figure>
-          <figure data-cat="doan"><button class="ph" type="button" data-full="img/orient2.jpg"><img loading="lazy" src="img/t/orient2.jpg" alt="BTC Clubday 2026"><span class="cap">BTC Clubday 2026</span></button></figure>
-          <figure data-cat="doan"><button class="ph" type="button" data-full="img/orient1.jpg"><img loading="lazy" src="img/t/orient1.jpg" alt="BTC Clubday 2026"><span class="cap">BTC Clubday 2026</span></button></figure>
-          <figure data-cat="doan"><button class="ph" type="button" data-full="img/traidem.jpg"><img loading="lazy" src="img/t/traidem.jpg" alt="Sự kiện PTNK&#x27;s Got Style"><span class="cap">Sự kiện PTNK&#x27;s Got Style</span></button></figure>
-          <figure data-cat="doan"><button class="ph" type="button" data-full="img/thoibao.jpg"><img loading="lazy" src="img/t/thoibao.jpg" alt="Hội Xuân: Thời báo Xuân Xưa"><span class="cap">Hội Xuân: Thời báo Xuân Xưa</span></button></figure>
-          <figure data-cat="doan"><button class="ph" type="button" data-full="img/tuyensinh.jpg"><img loading="lazy" src="img/t/tuyensinh.jpg" alt="CTV Thi thử TS10 PTNK 2026"><span class="cap">CTV Thi thử TS10 PTNK 2026</span></button></figure>
-          <figure data-cat="doan"><button class="ph" type="button" data-full="img/p6.jpg"><img loading="lazy" src="img/t/p6.jpg" alt="Kỷ niệm 30 năm thành lập PTNK (1996–2026)"><span class="cap">Kỷ niệm 30 năm thành lập PTNK (1996–2026)</span></button></figure>
-          <figure data-cat="doan"><button class="ph" type="button" data-full="img/p2.jpg"><img loading="lazy" src="img/t/p2.jpg" alt="CLB Vật Lý+"><span class="cap">CLB Vật Lý+</span></button></figure>
-          <figure data-cat="doan"><button class="ph" type="button" data-full="img/nhagiao2.jpg"><img loading="lazy" src="img/t/nhagiao2.jpg" alt="Ngày Nhà giáo Việt Nam 20-11-2025"><span class="cap">Ngày Nhà giáo Việt Nam 20-11-2025</span></button></figure>
-          <figure data-cat="doan"><button class="ph" type="button" data-full="img/cong.jpg"><img loading="lazy" src="img/t/cong.jpg" alt="CTV Hỗ trợ điểm thi TS10 PTNK 2026"><span class="cap">CTV Hỗ trợ điểm thi TS10 PTNK 2026</span></button></figure>
-          <figure data-cat="tinhnguyen"><button class="ph" type="button" data-full="img/raquan.jpg"><img loading="lazy" src="img/t/raquan.jpg" alt="Lễ ra quân Tình nguyện hè 2026, ĐHQG-HCM"><span class="cap">Lễ ra quân Tình nguyện hè 2026, ĐHQG-HCM</span></button></figure>
-          <figure data-cat="tinhnguyen"><button class="ph" type="button" data-full="img/hpd.jpg"><img loading="lazy" src="img/t/hpd.jpg" alt="Hoạt động “Hành trình mở khoá tiện ích số”, Phường Vĩnh Hội · 19/06/2026"><span class="cap">Hoạt động “Hành trình mở khoá tiện ích số”, Phường Vĩnh Hội · 19/06/2026</span></button></figure>
-          <figure data-cat="tinhnguyen"><button class="ph" type="button" data-full="img/labso.jpg"><img loading="lazy" src="img/t/labso.jpg" alt="Hoạt động “Phòng thí nghiệm số”, Phường An Đông · 03/07/2026"><span class="cap">Hoạt động “Phòng thí nghiệm số”, Phường An Đông · 03/07/2026</span></button></figure>
-          <figure data-cat="tinhnguyen"><button class="ph" type="button" data-full="img/thamhoi.jpg"><img loading="lazy" src="img/t/thamhoi.jpg" alt="Thăm hỏi và tặng quà cựu chiến binh năm 2026"><span class="cap">Thăm hỏi và tặng quà cựu chiến binh năm 2026</span></button></figure>
-          <figure data-cat="tinhnguyen"><button class="ph" type="button" data-full="img/p1.jpg"><img loading="lazy" src="img/t/p1.jpg" alt="Thăm Mái Ấm Thiện Duyên, Củ Chi"><span class="cap">Thăm Mái Ấm Thiện Duyên, Củ Chi</span></button></figure>
-          <figure data-cat="khoitin"><button class="ph" type="button" data-full="img/khoitin.jpg"><img loading="lazy" src="img/t/khoitin.jpg" alt="Chúng mình là khối chuyên Tin (2025–2028)"><span class="cap">Chúng mình là khối chuyên Tin (2025–2028)</span></button></figure>
-          <figure data-cat="khoitin"><button class="ph" type="button" data-full="img/tongket10.jpg"><img loading="lazy" src="img/t/tongket10.jpg" alt="Lễ tổng kết · tập thể lớp 10 Tin, khoá 2025–2028"><span class="cap">Lễ tổng kết · tập thể lớp 10 Tin, khoá 2025–2028</span></button></figure>
-          <figure data-cat="khoitin"><button class="ph" type="button" data-full="img/tin8_3.jpg"><img loading="lazy" src="img/t/tin8_3.jpg" alt="Lớp 10 Tin mừng 8/3"><span class="cap">Lớp 10 Tin mừng 8/3</span></button></figure>
-          <figure data-cat="khoitin"><button class="ph" type="button" data-full="img/tin_tet.jpg"><img loading="lazy" src="img/t/tin_tet.jpg" alt="Lớp 10 Tin dịp Tết"><span class="cap">Lớp 10 Tin dịp Tết</span></button></figure>
-          <figure data-cat="khoitin"><button class="ph" type="button" data-full="img/sap8bit.jpg"><img loading="lazy" src="img/t/sap8bit.jpg" alt="Sạp Tin 8-bit · Lễ hội mừng xuân 2026"><span class="cap">Sạp Tin 8-bit · Lễ hội mừng xuân 2026</span></button></figure>
-          <figure data-cat="khoitin"><button class="ph" type="button" data-full="img/cuchi.jpg"><img loading="lazy" src="img/t/cuchi.jpg" alt="Chuyến đi Địa đạo Củ Chi"><span class="cap">Chuyến đi Địa đạo Củ Chi</span></button></figure>
-          <figure data-cat="khoitin"><button class="ph" type="button" data-full="img/womens.jpg"><img loading="lazy" src="img/t/womens.jpg" alt="Ngày Phụ nữ Việt Nam cùng lớp"><span class="cap">Ngày Phụ nữ Việt Nam cùng lớp</span></button></figure>
-          <figure data-cat="khoitin"><button class="ph" type="button" data-full="img/nhagiao1.jpg"><img loading="lazy" src="img/t/nhagiao1.jpg" alt="Ngày Nhà giáo Việt Nam 20-11-2025 · 10 Tin"><span class="cap">Ngày Nhà giáo Việt Nam 20-11-2025 · 10 Tin</span></button></figure>
-          <figure data-cat="khoitin"><button class="ph" type="button" data-full="img/noel.jpg"><img loading="lazy" src="img/t/noel.jpg" alt="Merry Christmas · 10 Tin"><span class="cap">Merry Christmas · 10 Tin</span></button></figure>
+          <figure data-cat="hocthuat"><button class="ph" type="button" data-full="img/p7.webp"><img width="600" height="278" decoding="async" loading="lazy" src="img/t/p7.webp" alt="Lattice-based Cryptography Course at HCMUS"><span class="cap">Lattice-based Cryptography Course at HCMUS</span></button></figure>
+          <figure data-cat="hocthuat"><button class="ph" type="button" data-full="img/p3.webp"><img width="600" height="400" decoding="async" loading="lazy" src="img/t/p3.webp" alt="UIT Algo Bootcamp tại VNG Campus"><span class="cap">UIT Algo Bootcamp tại VNG Campus</span></button></figure>
+          <figure data-cat="hocthuat"><button class="ph" type="button" data-full="img/p4.webp"><img width="600" height="400" decoding="async" loading="lazy" src="img/t/p4.webp" alt="Lễ khai mạc tập huấn thuật toán, UIT"><span class="cap">Lễ khai mạc tập huấn thuật toán, UIT</span></button></figure>
+          <figure data-cat="hocthuat"><button class="ph" type="button" data-full="img/p5.webp"><img width="600" height="338" decoding="async" loading="lazy" src="img/t/p5.webp" alt="Trại huấn luyện thuật toán"><span class="cap">Trại huấn luyện thuật toán</span></button></figure>
+          <figure data-cat="doan"><button class="ph" type="button" data-full="img/p8.webp"><img width="600" height="400" decoding="async" loading="lazy" src="img/t/p8.webp" alt="Đại hội đại biểu Đoàn trường"><span class="cap">Đại hội đại biểu Đoàn trường</span></button></figure>
+          <figure data-cat="doan"><button class="ph" type="button" data-full="img/got_style.webp"><img width="600" height="400" decoding="async" loading="lazy" src="img/t/got_style.webp" alt="Hội trại truyền thống · cuộc thi PTNK&#x27;s Got Style 2026"><span class="cap">Hội trại truyền thống · cuộc thi PTNK&#x27;s Got Style 2026</span></button></figure>
+          <figure data-cat="doan"><button class="ph" type="button" data-full="img/orient2.webp"><img width="600" height="400" decoding="async" loading="lazy" src="img/t/orient2.webp" alt="BTC Clubday 2026"><span class="cap">BTC Clubday 2026</span></button></figure>
+          <figure data-cat="doan"><button class="ph" type="button" data-full="img/orient1.webp"><img width="600" height="400" decoding="async" loading="lazy" src="img/t/orient1.webp" alt="BTC Clubday 2026"><span class="cap">BTC Clubday 2026</span></button></figure>
+          <figure data-cat="doan"><button class="ph" type="button" data-full="img/traidem.webp"><img width="600" height="400" decoding="async" loading="lazy" src="img/t/traidem.webp" alt="Sự kiện PTNK&#x27;s Got Style"><span class="cap">Sự kiện PTNK&#x27;s Got Style</span></button></figure>
+          <figure data-cat="doan"><button class="ph" type="button" data-full="img/thoibao.webp"><img width="600" height="400" decoding="async" loading="lazy" src="img/t/thoibao.webp" alt="Hội Xuân: Thời báo Xuân Xưa"><span class="cap">Hội Xuân: Thời báo Xuân Xưa</span></button></figure>
+          <figure data-cat="doan"><button class="ph" type="button" data-full="img/tuyensinh.webp"><img width="600" height="450" decoding="async" loading="lazy" src="img/t/tuyensinh.webp" alt="CTV Thi thử TS10 PTNK 2026"><span class="cap">CTV Thi thử TS10 PTNK 2026</span></button></figure>
+          <figure data-cat="doan"><button class="ph" type="button" data-full="img/p6.webp"><img width="600" height="400" decoding="async" loading="lazy" src="img/t/p6.webp" alt="Kỷ niệm 30 năm thành lập PTNK (1996–2026)"><span class="cap">Kỷ niệm 30 năm thành lập PTNK (1996–2026)</span></button></figure>
+          <figure data-cat="doan"><button class="ph" type="button" data-full="img/p2.webp"><img width="600" height="400" decoding="async" loading="lazy" src="img/t/p2.webp" alt="CLB Vật Lý+"><span class="cap">CLB Vật Lý+</span></button></figure>
+          <figure data-cat="doan"><button class="ph" type="button" data-full="img/nhagiao2.webp"><img width="600" height="400" decoding="async" loading="lazy" src="img/t/nhagiao2.webp" alt="Ngày Nhà giáo Việt Nam 20-11-2025"><span class="cap">Ngày Nhà giáo Việt Nam 20-11-2025</span></button></figure>
+          <figure data-cat="doan"><button class="ph" type="button" data-full="img/cong.webp"><img width="450" height="600" decoding="async" loading="lazy" src="img/t/cong.webp" alt="CTV Hỗ trợ điểm thi TS10 PTNK 2026"><span class="cap">CTV Hỗ trợ điểm thi TS10 PTNK 2026</span></button></figure>
+          <figure data-cat="tinhnguyen"><button class="ph" type="button" data-full="img/raquan.webp"><img width="600" height="400" decoding="async" loading="lazy" src="img/t/raquan.webp" alt="Lễ ra quân Tình nguyện hè 2026, ĐHQG-HCM"><span class="cap">Lễ ra quân Tình nguyện hè 2026, ĐHQG-HCM</span></button></figure>
+          <figure data-cat="tinhnguyen"><button class="ph" type="button" data-full="img/hpd.webp"><img width="600" height="359" decoding="async" loading="lazy" src="img/t/hpd.webp" alt="Hoạt động “Hành trình mở khoá tiện ích số”, Phường Vĩnh Hội · 19/06/2026"><span class="cap">Hoạt động “Hành trình mở khoá tiện ích số”, Phường Vĩnh Hội · 19/06/2026</span></button></figure>
+          <figure data-cat="tinhnguyen"><button class="ph" type="button" data-full="img/labso.webp"><img width="600" height="400" decoding="async" loading="lazy" src="img/t/labso.webp" alt="Hoạt động “Phòng thí nghiệm số”, Phường An Đông · 03/07/2026"><span class="cap">Hoạt động “Phòng thí nghiệm số”, Phường An Đông · 03/07/2026</span></button></figure>
+          <figure data-cat="tinhnguyen"><button class="ph" type="button" data-full="img/thamhoi.webp"><img width="600" height="450" decoding="async" loading="lazy" src="img/t/thamhoi.webp" alt="Thăm hỏi và tặng quà cựu chiến binh năm 2026"><span class="cap">Thăm hỏi và tặng quà cựu chiến binh năm 2026</span></button></figure>
+          <figure data-cat="tinhnguyen"><button class="ph" type="button" data-full="img/p1.webp"><img width="600" height="400" decoding="async" loading="lazy" src="img/t/p1.webp" alt="Thăm Mái Ấm Thiện Duyên, Củ Chi"><span class="cap">Thăm Mái Ấm Thiện Duyên, Củ Chi</span></button></figure>
+          <figure data-cat="khoitin"><button class="ph" type="button" data-full="img/khoitin.webp"><img width="600" height="277" decoding="async" loading="lazy" src="img/t/khoitin.webp" alt="Chúng mình là khối chuyên Tin (2025–2028)"><span class="cap">Chúng mình là khối chuyên Tin (2025–2028)</span></button></figure>
+          <figure data-cat="khoitin"><button class="ph" type="button" data-full="img/tongket10.webp"><img width="600" height="450" decoding="async" loading="lazy" src="img/t/tongket10.webp" alt="Lễ tổng kết · tập thể lớp 10 Tin, khoá 2025–2028"><span class="cap">Lễ tổng kết · tập thể lớp 10 Tin, khoá 2025–2028</span></button></figure>
+          <figure data-cat="khoitin"><button class="ph" type="button" data-full="img/tin8_3.webp"><img width="600" height="338" decoding="async" loading="lazy" src="img/t/tin8_3.webp" alt="Lớp 10 Tin mừng 8/3"><span class="cap">Lớp 10 Tin mừng 8/3</span></button></figure>
+          <figure data-cat="khoitin"><button class="ph" type="button" data-full="img/tin_tet.webp"><img width="600" height="400" decoding="async" loading="lazy" src="img/t/tin_tet.webp" alt="Lớp 10 Tin dịp Tết"><span class="cap">Lớp 10 Tin dịp Tết</span></button></figure>
+          <figure data-cat="khoitin"><button class="ph" type="button" data-full="img/sap8bit.webp"><img width="600" height="450" decoding="async" loading="lazy" src="img/t/sap8bit.webp" alt="Sạp Tin 8-bit · Lễ hội mừng xuân 2026"><span class="cap">Sạp Tin 8-bit · Lễ hội mừng xuân 2026</span></button></figure>
+          <figure data-cat="khoitin"><button class="ph" type="button" data-full="img/cuchi.webp"><img width="600" height="450" decoding="async" loading="lazy" src="img/t/cuchi.webp" alt="Chuyến đi Địa đạo Củ Chi"><span class="cap">Chuyến đi Địa đạo Củ Chi</span></button></figure>
+          <figure data-cat="khoitin"><button class="ph" type="button" data-full="img/womens.webp"><img width="600" height="449" decoding="async" loading="lazy" src="img/t/womens.webp" alt="Ngày Phụ nữ Việt Nam cùng lớp"><span class="cap">Ngày Phụ nữ Việt Nam cùng lớp</span></button></figure>
+          <figure data-cat="khoitin"><button class="ph" type="button" data-full="img/nhagiao1.webp"><img width="600" height="400" decoding="async" loading="lazy" src="img/t/nhagiao1.webp" alt="Ngày Nhà giáo Việt Nam 20-11-2025 · 10 Tin"><span class="cap">Ngày Nhà giáo Việt Nam 20-11-2025 · 10 Tin</span></button></figure>
+          <figure data-cat="khoitin"><button class="ph" type="button" data-full="img/noel.webp"><img width="600" height="450" decoding="async" loading="lazy" src="img/t/noel.webp" alt="Merry Christmas · 10 Tin"><span class="cap">Merry Christmas · 10 Tin</span></button></figure>
       </div>
       <div class="more-row"><button type="button" class="btn" id="more">Xem thêm ảnh</button></div>
     </div>
@@ -435,6 +479,11 @@ footer .mono{color:var(--code)}
           <p><a href="https://www.facebook.com/quan.pham.916931/" target="_blank" rel="noopener">facebook.com/quan.pham.916931</a></p>
           <p><a href="mailto:phamlmquan@gmail.com">phamlmquan@gmail.com</a></p>
           <p><a href="tel:+84906636310">0906 636 310</a></p>
+          <div class="socials">
+            <a href="https://www.instagram.com/quanpham0603" target="_blank" rel="noopener">Instagram ↗</a>
+            <a href="https://www.tiktok.com/@quanpham.ptnk" target="_blank" rel="noopener">TikTok ↗</a>
+            <a href="https://beacons.ai/_wil.quannpham_" target="_blank" rel="noopener">Beacons ↗</a>
+          </div>
         </div>
         <div class="cta">
           <a class="btn primary" href="https://www.facebook.com/quan.pham.916931/" target="_blank" rel="noopener">Mở Facebook ↗</a>
@@ -514,10 +563,10 @@ footer .mono{color:var(--code)}
   if (reduce){ for (var k = 0; k < 60; k++) tick(); }
   else { timer = setInterval(tick, 60); }
   var rt; window.addEventListener('resize', function(){ clearTimeout(rt); rt = setTimeout(fit, 150); });
-  document.addEventListener('visibilitychange', function(){
-    if (reduce) return;
-    if (document.hidden) { clearInterval(timer); } else { timer = setInterval(tick, 60); }
-  });
+  var heroOn = true;
+  function sync(){ clearInterval(timer); timer = null; if (!reduce && heroOn && !document.hidden) timer = setInterval(tick, 60); }
+  document.addEventListener('visibilitychange', sync);
+  if ('IntersectionObserver' in window) new IntersectionObserver(function(es){ heroOn = es[0].isIntersecting; sync(); }).observe(cv.parentElement);
 
   /* Thư viện ảnh: lọc, xem thêm, xem ảnh lớn */
   var figs = Array.prototype.slice.call(document.querySelectorAll('#grid figure'));
@@ -543,6 +592,16 @@ footer .mono{color:var(--code)}
   moreBtn.addEventListener('click', function(){ expanded = true; apply(); });
   apply();
 
+  var certMode = null;
+  document.querySelectorAll('.cert-ph').forEach(function(b){
+    b.addEventListener('click', function(){
+      lastBtn = b; certMode = b;
+      lbImg.src = b.dataset.full; lbImg.alt = b.querySelector('img').alt;
+      lbCap.textContent = b.parentNode.querySelector('b').textContent;
+      lb.hidden = false; lb.classList.add('single'); document.body.classList.add('noscroll');
+      document.getElementById('lb-close').focus();
+    });
+  });
   var lb = document.getElementById('lb'), lbImg = document.getElementById('lb-img'), lbCap = document.getElementById('lb-cap');
   function showAt(i){
     var list = matches(); if (!list.length) return;
@@ -552,7 +611,7 @@ footer .mono{color:var(--code)}
     lbCap.textContent = (cur + 1) + '/' + list.length + ' · ' + b.querySelector('.cap').textContent;
   }
   function openLb(btn){
-    lastBtn = btn;
+    lastBtn = btn; certMode = null; lb.classList.remove('single');
     showAt(matches().indexOf(btn.parentNode));
     lb.hidden = false; document.body.classList.add('noscroll');
     document.getElementById('lb-close').focus();
@@ -569,6 +628,7 @@ footer .mono{color:var(--code)}
   document.addEventListener('keydown', function(e){
     if (lb.hidden) return;
     if (e.key === 'Escape') closeLb();
+    else if (certMode) return;
     else if (e.key === 'ArrowLeft') showAt(cur - 1);
     else if (e.key === 'ArrowRight') showAt(cur + 1);
   });
@@ -579,11 +639,11 @@ footer .mono{color:var(--code)}
     var io = new IntersectionObserver(function(es){
       es.forEach(function(e){
         if (e.isIntersecting){
-          links.forEach(function(a){ a.classList.toggle('on', a.getAttribute('href') === '#' + e.target.id); });
+          links.forEach(function(a){ var on = a.getAttribute('href') === '#' + e.target.id; a.classList.toggle('on', on); if (on){ var ul = a.closest('ul'); ul.scrollTo({left: a.offsetLeft - ul.clientWidth / 2 + a.offsetWidth / 2, behavior: reduce ? 'auto' : 'smooth'}); } });
         }
       });
     }, {rootMargin: '-40% 0px -55% 0px'});
-    ['vai-tro','hoat-dong','lab','khoanh-khac'].forEach(function(id){ io.observe(document.getElementById(id)); });
+    ['vai-tro','hoat-dong','lab','chung-chi','khoanh-khac','lien-he'].forEach(function(id){ io.observe(document.getElementById(id)); });
   }
 
   /* Cipher Lab */
@@ -649,22 +709,61 @@ footer .mono{color:var(--code)}
     vigenere: 'Khoá là một từ, mỗi chữ cái của khoá cho một mức dịch khác nhau. Mạnh hơn Caesar nhưng vẫn bị bẻ bằng phân tích tần suất (Kasiski).',
     xor: 'Mỗi byte của văn bản XOR với byte của khoá, in ra dạng hex. Giải mã: dán hex vào ô đầu vào, dùng cùng khoá. Khoá ngắn lặp lại thì không an toàn.',
     base64: 'Đây là cách biểu diễn, <b>không phải</b> mã hoá. Ai cũng giải ngược được.',
+    lwe: 'Mô phỏng thu nhỏ Learning With Errors, nền tảng của ML-KEM (Kyber). Khoá công khai là b = A·s + e mod q. Mỗi bit được giấu thành cặp (u, v); nhờ nhiễu nhỏ, người có s vẫn đọc được, còn kẻ tấn công phải giải bài toán lưới. Tham số ở đây quá nhỏ để an toàn thật.',
     sha256: 'Hàm băm một chiều: cùng đầu vào luôn ra cùng 64 ký tự hex, đổi một ký tự là kết quả khác hoàn toàn.'
   };
+
+  function lwe(s, seed){
+    var n = 16, q = 257, m = 32, H = 128;
+    var st = 2166136261;
+    for (var i = 0; i < seed.length; i++){ st ^= seed.charCodeAt(i); st = Math.imul(st, 16777619) >>> 0; }
+    function rnd(k){ st ^= st << 13; st >>>= 0; st ^= st >>> 17; st ^= st << 5; st >>>= 0; return st % k; }
+    var mod = function(x){ return ((x % q) + q) % q; };
+    var S = [], A = [], B = [];
+    for (var j = 0; j < n; j++) S.push(rnd(q));
+    for (var r = 0; r < m; r++){
+      var row = [], dot = 0;
+      for (j = 0; j < n; j++){ row.push(rnd(q)); dot += row[j] * S[j]; }
+      A.push(row); B.push(mod(dot + rnd(3) - 1));
+    }
+    var bytes = new TextEncoder().encode(s), cts = [], rec = [], noise = [];
+    bytes.forEach(function(by){
+      var val = 0;
+      for (var k = 7; k >= 0; k--){
+        var bit = (by >> k) & 1, u = new Array(n).fill(0), v = bit * H;
+        for (var r = 0; r < m; r++) if (rnd(2)){ for (var j = 0; j < n; j++) u[j] += A[r][j]; v += B[r]; }
+        u = u.map(mod); v = mod(v);
+        var d = v; for (j = 0; j < n; j++) d -= u[j] * S[j]; d = mod(d);
+        cts.push([u, v]); if (noise.length < 8) noise.push(d);
+        val = (val << 1) | (d > q / 4 && d < 3 * q / 4 ? 1 : 0);
+      }
+      rec.push(val);
+    });
+    if (!bytes.length) return 'Nhập văn bản để mã hoá.';
+    var c = cts[0];
+    return 'n=' + n + ', q=' + q + ', m=' + m + ', nhiễu e ∈ {−1, 0, 1}\n' +
+      's  = [' + S.join(', ') + ']\n\n' +
+      'Bit đầu tiên → (u, v):\nu  = [' + c[0].join(', ') + ']\nv  = ' + c[1] + '\n\n' +
+      bytes.length + ' byte → ' + cts.length + ' cặp (u, v), khoảng ' + cts.length * (n + 1) + ' số mod q\n' +
+      'v − ⟨u, s⟩ của 8 bit đầu: ' + noise.join(', ') + '\n(gần 0 → bit 0, gần ' + H + ' → bit 1)\n\n' +
+      'Giải mã: ' + new TextDecoder().decode(new Uint8Array(rec));
+  }
 
   function mode(){ return document.querySelector('input[name=mode]:checked').value; }
   var seq = 0;
   function run(){
     var m = mode(), s = inp.value, id = ++seq;
     $('f-shift').hidden = m !== 'caesar';
-    $('f-key').hidden = !(m === 'vigenere' || m === 'xor');
-    $('f-dir').hidden = m === 'sha256';
+    $('f-key').hidden = !(m === 'vigenere' || m === 'xor' || m === 'lwe');
+    $('key-lbl').textContent = m === 'lwe' ? 'Hạt giống khoá' : 'Khoá';
+    $('f-dir').hidden = m === 'sha256' || m === 'lwe';
     hint.innerHTML = hints[m];
     var r;
     if (m === 'caesar') r = caesar(s, dir === 'enc' ? +shift.value : 26 - shift.value);
     else if (m === 'vigenere') r = vigenere(s, key.value, dir);
     else if (m === 'xor') r = xor(s, key.value, dir);
     else if (m === 'base64') r = b64(s, dir);
+    else if (m === 'lwe') r = lwe(s, key.value || 'PTNK');
     else { sha(s).then(function(h){ if (id === seq) show(h); }); return; }
     show(r === null ? 'Nhập khoá gồm ít nhất một ký tự.' : r);
   }
