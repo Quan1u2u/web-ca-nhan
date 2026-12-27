@@ -56,6 +56,11 @@ a{color:inherit}
 .pill ul a:hover,.pill ul a.on{background:var(--surface);color:var(--ink)}
 .pill .fb{flex:none;padding:8px 14px;border-radius:999px;background:var(--blue);font-size:13px;font-weight:600;text-decoration:none;color:#fff}
 .pill .fb:hover{outline:1px solid var(--gold)}
+.pill .lang{flex:none;display:inline-flex;padding:3px;border:1px solid var(--line);border-radius:999px;background:var(--surface);font:600 12px var(--mono);color:var(--muted);cursor:pointer}
+.pill .lang span{padding:5px 9px;border-radius:999px}
+.pill .lang[data-cur=vi] span[data-l=vi],.pill .lang[data-cur=en] span[data-l=en]{background:var(--blue);color:#fff}
+.pill .lang:hover{border-color:var(--gold)}
+html[lang=en] .en{display:none}
 
 /* hero */
 .hero{position:relative;overflow:hidden;padding-block:48px 56px;margin-top:-64px;padding-top:112px}
@@ -270,6 +275,7 @@ footer .mono{color:var(--code)}
         <li><a href="#lien-he">Liên hệ</a></li>
       </ul>
       <a class="fb" href="https://www.facebook.com/quan.pham.916931/" target="_blank" rel="noopener">Facebook ↗</a>
+      <button class="lang" id="lang" type="button" data-cur="vi" data-noi18n aria-label="Language / Ngôn ngữ" title="Tiếng Việt / English"><span data-l="vi">VI</span><span data-l="en">EN</span></button>
     </nav>
   </div>
 </div>
@@ -281,7 +287,7 @@ footer .mono{color:var(--code)}
       <div>
         <div class="kicker"><span>Đoàn</span><span>×</span><span>Chuyên Tin</span><span>×</span><span>Mật mã</span></div>
         <h1 id="name" aria-label="Phạm Lê Minh Quân"><span class="dec" aria-hidden="true">Phạm Lê Minh Quân</span></h1>
-        <p class="lead"><b>Phó Bí thư Đoàn Trường Phổ thông Năng khiếu, ĐHQG-HCM</b>, học <b>chuyên Tin</b>, nghiên cứu <b>mật mã học</b>.<span class="en" lang="en">Deputy Secretary of the Youth Union, High School for the Gifted, VNU-HCM</span></p>
+        <p class="lead" data-i18n="lead"><b>Phó Bí thư Đoàn Trường Phổ thông Năng khiếu, ĐHQG-HCM</b>, học <b>chuyên Tin</b>, nghiên cứu <b>mật mã học</b>.<span class="en" lang="en">Deputy Secretary of the Youth Union, High School for the Gifted, VNU-HCM</span></p>
         <div class="cta">
           <a class="btn primary" href="#vai-tro">Xem vai trò</a>
           <a class="btn" href="#lab">Thử Cipher Lab</a>
@@ -394,7 +400,7 @@ footer .mono{color:var(--code)}
             <input id="shift" type="range" min="1" max="25" value="3">
           </div>
           <div class="field" id="f-key" hidden>
-            <label for="key" id="key-lbl">Khoá</label>
+            <label for="key" id="key-lbl" data-noi18n>Khoá</label>
             <input id="key" type="text" value="DOAN" spellcheck="false" autocomplete="off">
           </div>
           <div class="field" id="f-dir" style="flex:0 0 auto">
@@ -407,7 +413,7 @@ footer .mono{color:var(--code)}
         </div>
         <div class="field">
           <span class="lbl">Kết quả</span>
-          <div class="out" id="out" aria-live="polite"></div>
+          <div class="out" id="out" aria-live="polite" data-noi18n></div>
         </div>
         <p class="hint" id="hint"></p>
       </div>
@@ -427,7 +433,7 @@ footer .mono{color:var(--code)}
 
   <section id="khoanh-khac">
     <div class="wrap">
-      <div class="sec-head"><span class="path">~/khoanh-khac</span><h2>Khoảnh khắc</h2><span class="sec-note" id="count">29 ảnh</span></div>
+      <div class="sec-head"><span class="path">~/khoanh-khac</span><h2>Khoảnh khắc</h2><span class="sec-note" id="count" data-noi18n>29 ảnh</span></div>
       <div class="filters" role="group" aria-label="Lọc ảnh theo nhóm">
         <button type="button" class="chipbtn" data-f="all" aria-pressed="true">Tất cả</button>
         <button type="button" class="chipbtn" data-f="hocthuat" aria-pressed="false">Học thuật</button>
@@ -466,7 +472,7 @@ footer .mono{color:var(--code)}
           <figure data-cat="khoitin"><button class="ph" type="button" data-full="img/nhagiao1.webp"><img width="600" height="400" decoding="async" loading="lazy" src="img/t/nhagiao1.webp" alt="Ngày Nhà giáo Việt Nam 20-11-2025 · 10 Tin"><span class="cap">Ngày Nhà giáo Việt Nam 20-11-2025 · 10 Tin</span></button></figure>
           <figure data-cat="khoitin"><button class="ph" type="button" data-full="img/noel.webp"><img width="600" height="450" decoding="async" loading="lazy" src="img/t/noel.webp" alt="Merry Christmas · 10 Tin"><span class="cap">Merry Christmas · 10 Tin</span></button></figure>
       </div>
-      <div class="more-row"><button type="button" class="btn" id="more">Xem thêm ảnh</button></div>
+      <div class="more-row"><button type="button" class="btn" id="more" data-noi18n>Xem thêm ảnh</button></div>
     </div>
   </section>
 
@@ -515,6 +521,14 @@ footer .mono{color:var(--code)}
   var CODE = css.getPropertyValue('--code').trim() || '#52e0b4';
   var RED = css.getPropertyValue('--red').trim() || '#ec3b43';
   var BLUE = css.getPropertyValue('--blue-ink').trim() || '#7ab0ff';
+
+  /* Ngôn ngữ: vi (mặc định) hoặc en. ?lang=en hoặc lựa chọn đã lưu */
+  var LANG = 'vi';
+  try {
+    var qp = new URLSearchParams(location.search).get('lang'), sv = localStorage.getItem('lang');
+    LANG = (qp === 'en' || qp === 'vi') ? qp : (sv === 'en' ? 'en' : 'vi');
+  } catch (e) {}
+  function t(vi, en){ return LANG === 'en' ? en : vi; }
 
   /* Tên giải mã dần từ chuỗi hex */
   var nameEl = document.querySelector('#name .dec');
@@ -585,8 +599,8 @@ footer .mono{color:var(--code)}
     list.forEach(function(f, i){ f.hidden = !(expanded || i < PAGE); });
     var rest = list.length - (expanded ? list.length : Math.min(PAGE, list.length));
     moreBtn.parentNode.hidden = rest <= 0;
-    moreBtn.textContent = 'Xem thêm ' + rest + ' ảnh';
-    countEl.textContent = list.length + ' ảnh';
+    moreBtn.textContent = t('Xem thêm ' + rest + ' ảnh', 'Show ' + rest + ' more photo' + (rest === 1 ? '' : 's'));
+    countEl.textContent = t(list.length + ' ảnh', list.length + ' photo' + (list.length === 1 ? '' : 's'));
   }
   document.querySelectorAll('.chipbtn').forEach(function(b){
     b.addEventListener('click', function(){
@@ -682,7 +696,7 @@ footer .mono{color:var(--code)}
     if (d === 'enc') data = new TextEncoder().encode(s);
     else {
       var hex = s.replace(/[^0-9a-f]/gi,'');
-      if (hex.length % 2 || !hex.length) return 'Dán chuỗi hex (ví dụ: 1f 0a 3c) vào ô đầu vào.';
+      if (hex.length % 2 || !hex.length) return t('Dán chuỗi hex (ví dụ: 1f 0a 3c) vào ô đầu vào.', 'Paste a hex string (e.g. 1f 0a 3c) into the input box.');
       data = new Uint8Array(hex.match(/../g).map(function(h){ return parseInt(h,16); }));
     }
     var res = data.map(function(b,i){ return b ^ kb[i % kb.length]; });
@@ -697,10 +711,10 @@ footer .mono{color:var(--code)}
       }
       var raw = atob(s.trim()), arr = Uint8Array.from(raw, function(c){ return c.charCodeAt(0); });
       return new TextDecoder().decode(arr);
-    }catch(e){ return 'Chuỗi Base64 không hợp lệ.'; }
+    }catch(e){ return t('Chuỗi Base64 không hợp lệ.', 'Invalid Base64 string.'); }
   }
   function sha(s){
-    if (!(window.crypto && crypto.subtle)) return Promise.resolve('Trình duyệt này không hỗ trợ SHA-256 (WebCrypto).');
+    if (!(window.crypto && crypto.subtle)) return Promise.resolve(t('Trình duyệt này không hỗ trợ SHA-256 (WebCrypto).', 'This browser does not support SHA-256 (WebCrypto).'));
     return crypto.subtle.digest('SHA-256', new TextEncoder().encode(s)).then(function(buf){
       return Array.from(new Uint8Array(buf), function(b){ return b.toString(16).padStart(2,'0'); }).join('');
     });
@@ -718,6 +732,15 @@ footer .mono{color:var(--code)}
     lwe: 'Mô phỏng thu nhỏ Learning With Errors, nền tảng của ML-KEM (Kyber). Khoá công khai là b = A·s + e mod q. Mỗi bit được giấu thành cặp (u, v); nhờ nhiễu nhỏ, người có s vẫn đọc được, còn kẻ tấn công phải giải bài toán lưới. Tham số ở đây quá nhỏ để an toàn thật.',
     sha256: 'Hàm băm một chiều: cùng đầu vào luôn ra cùng 64 ký tự hex, đổi một ký tự là kết quả khác hoàn toàn.'
   };
+  var hintsEn = {
+    caesar: 'Each letter is shifted by a fixed number of positions. Vietnamese diacritics are stripped before encryption. With only 25 keys it can be broken instantly.',
+    vigenere: 'The key is a word; each of its letters gives a different shift. Stronger than Caesar, but still broken by frequency analysis (Kasiski).',
+    xor: 'Each byte of the text is XORed with a byte of the key and printed as hex. To decrypt: paste the hex into the input box and use the same key. A short repeating key is not secure.',
+    base64: 'This is a representation, <b>not</b> encryption. Anyone can reverse it.',
+    lwe: 'A miniature Learning With Errors simulation, the basis of ML-KEM (Kyber). The public key is b = A·s + e mod q. Each bit is hidden as a pair (u, v); thanks to the small noise, whoever holds s can still read it, while an attacker must solve a lattice problem. These parameters are far too small to be secure.',
+    sha256: 'A one-way hash: the same input always gives the same 64 hex characters, and changing a single character changes the result completely.'
+  };
+
 
   function lwe(s, seed){
     var n = 16, q = 257, m = 32, H = 128;
@@ -745,14 +768,17 @@ footer .mono{color:var(--code)}
       }
       rec.push(val);
     });
-    if (!bytes.length) return 'Nhập văn bản để mã hoá.';
+    if (!bytes.length) return t('Nhập văn bản để mã hoá.', 'Enter some text to encrypt.');
     var c = cts[0];
-    return 'n=' + n + ', q=' + q + ', m=' + m + ', nhiễu e ∈ {−1, 0, 1}\n' +
+    var vi = LANG !== 'en';
+    return 'n=' + n + ', q=' + q + ', m=' + m + (vi ? ', nhiễu e ∈ {−1, 0, 1}' : ', noise e ∈ {−1, 0, 1}') + '\n' +
       's  = [' + S.join(', ') + ']\n\n' +
-      'Bit đầu tiên → (u, v):\nu  = [' + c[0].join(', ') + ']\nv  = ' + c[1] + '\n\n' +
-      bytes.length + ' byte → ' + cts.length + ' cặp (u, v), khoảng ' + cts.length * (n + 1) + ' số mod q\n' +
-      'v − ⟨u, s⟩ của 8 bit đầu: ' + noise.join(', ') + '\n(gần 0 → bit 0, gần ' + H + ' → bit 1)\n\n' +
-      'Giải mã: ' + new TextDecoder().decode(new Uint8Array(rec));
+      (vi ? 'Bit đầu tiên → (u, v):' : 'First bit → (u, v):') + '\nu  = [' + c[0].join(', ') + ']\nv  = ' + c[1] + '\n\n' +
+      (vi ? bytes.length + ' byte → ' + cts.length + ' cặp (u, v), khoảng ' + cts.length * (n + 1) + ' số mod q\n'
+          : bytes.length + ' byte(s) → ' + cts.length + ' pairs (u, v), about ' + cts.length * (n + 1) + ' numbers mod q\n') +
+      (vi ? 'v − ⟨u, s⟩ của 8 bit đầu: ' : 'v − ⟨u, s⟩ for the first 8 bits: ') + noise.join(', ') +
+      (vi ? '\n(gần 0 → bit 0, gần ' + H + ' → bit 1)\n\nGiải mã: ' : '\n(near 0 → bit 0, near ' + H + ' → bit 1)\n\nDecrypted: ') +
+      new TextDecoder().decode(new Uint8Array(rec));
   }
 
   function mode(){ return document.querySelector('input[name=mode]:checked').value; }
@@ -761,9 +787,9 @@ footer .mono{color:var(--code)}
     var m = mode(), s = inp.value, id = ++seq;
     $('f-shift').hidden = m !== 'caesar';
     $('f-key').hidden = !(m === 'vigenere' || m === 'xor' || m === 'lwe');
-    $('key-lbl').textContent = m === 'lwe' ? 'Hạt giống khoá' : 'Khoá';
+    $('key-lbl').textContent = m === 'lwe' ? t('Hạt giống khoá', 'Key seed') : t('Khoá', 'Key');
     $('f-dir').hidden = m === 'sha256' || m === 'lwe';
-    hint.innerHTML = hints[m];
+    hint.innerHTML = (LANG === 'en' ? hintsEn : hints)[m];
     var r;
     if (m === 'caesar') r = caesar(s, dir === 'enc' ? +shift.value : 26 - shift.value);
     else if (m === 'vigenere') r = vigenere(s, key.value, dir);
@@ -771,17 +797,17 @@ footer .mono{color:var(--code)}
     else if (m === 'base64') r = b64(s, dir);
     else if (m === 'lwe') r = lwe(s, key.value || 'PTNK');
     else { sha(s).then(function(h){ if (id === seq) show(h); }); return; }
-    show(r === null ? 'Nhập khoá gồm ít nhất một ký tự.' : r);
+    show(r === null ? t('Nhập khoá gồm ít nhất một ký tự.', 'Enter a key of at least one character.') : r);
   }
-  function show(t){
-    out.textContent = t;
+  function show(txt){
+    out.textContent = txt;
     var b = document.createElement('button');
-    b.type = 'button'; b.className = 'copy'; b.textContent = 'Sao chép';
+    b.type = 'button'; b.className = 'copy'; b.textContent = t('Sao chép', 'Copy');
     b.addEventListener('click', function(){
-      var done = function(){ b.textContent = 'Đã chép'; setTimeout(function(){ b.textContent = 'Sao chép'; }, 1200); };
+      var done = function(){ b.textContent = t('Đã chép', 'Copied'); setTimeout(function(){ b.textContent = t('Sao chép', 'Copy'); }, 1200); };
       function sel(){ var r = document.createRange(); r.selectNodeContents(out.firstChild); var g = getSelection(); g.removeAllRanges(); g.addRange(r); }
       if (navigator.clipboard && navigator.clipboard.writeText){
-        navigator.clipboard.writeText(t).then(done, sel);
+        navigator.clipboard.writeText(txt).then(done, sel);
       } else sel();
     });
     out.appendChild(b);
@@ -799,6 +825,174 @@ footer .mono{color:var(--code)}
   key.addEventListener('input', run);
   document.querySelectorAll('input[name=mode]').forEach(function(r){ r.addEventListener('change', run); });
   run();
+
+  /* Song ngữ: chọn VI/EN, dịch văn bản tĩnh theo từ điển */
+  var DICT = {
+ "Điều hướng": "Navigation",
+ "Vai trò": "Roles",
+ "Hoạt động": "Activities",
+ "Chứng chỉ": "Certificates",
+ "Khoảnh khắc": "Moments",
+ "Liên hệ": "Contact",
+ "Đoàn": "Youth Union",
+ "Chuyên Tin": "Informatics major",
+ "Mật mã": "Cryptography",
+ "Xem vai trò": "View roles",
+ "Thử Cipher Lab": "Try Cipher Lab",
+ "Đoàn trường PTNK ↗": "PTNK Youth Union ↗",
+ "Thẻ định danh": "Identity card",
+ "Phạm Lê Minh Quân trong áo đồng phục lớp": "Phạm Lê Minh Quân in the class uniform",
+ "ĐOÀN VIÊN": "YOUTH UNION MEMBER",
+ "Đoàn viên": "Youth Union member",
+ "Chức vụ": "Position",
+ "Trường": "School",
+ "Chuyên": "Major",
+ "Khoá": "Cohort",
+ "Phó Bí thư Đoàn Trường": "Deputy Secretary of the Youth Union",
+ "Phổ thông Năng khiếu": "High School for the Gifted",
+ "Tin học": "Informatics",
+ "Caesar +3 của tên": "Caesar +3 of the name",
+ "Một người, nhiều hệ toạ độ": "One person, many coordinate systems",
+ "Hành trình hoạt động": "Activity timeline",
+ "Theo mục Giới thiệu trên Facebook": "From the About section on Facebook",
+ "Chạy ngay trong trình duyệt, không gửi dữ liệu đi đâu": "Runs right in your browser; no data is sent anywhere",
+ "Theo trang Beacons": "From the Beacons page",
+ "ĐOÀN": "YOUTH UNION",
+ "Phó Bí thư Đoàn Trường PTNK": "Deputy Secretary of the Youth Union, PTNK",
+ "Từ Uỷ viên Ban Chấp hành (11/2025) lên Phó Bí thư (10/2026). Làm việc cùng đoàn viên ở đại hội, hội trại và các hoạt động của trường.": "Moved from Executive Committee Member (11/2025) to Deputy Secretary (10/2026). Works with Union members at congresses, camps and school activities.",
+ "Đại hội đại biểu": "Delegates' Congress",
+ "Nhiệm kỳ BCH": "Executive Committee term",
+ "CLB, đội nhóm": "Clubs & teams",
+ "TIN HỌC": "INFORMATICS",
+ "Khối chuyên Tin 2025–2028, Phổ thông Năng khiếu. Từng tham gia UIT Algo Bootcamp.": "Informatics specialized class 2025–2028, High School for the Gifted. Attended UIT Algo Bootcamp.",
+ "MẬT MÃ": "CRYPTO",
+ "Nghiên cứu mật mã học": "Studying cryptography",
+ "Mật mã dựa trên lưới (LWE), hậu lượng tử. Khoá Lattice-based Cryptography tại HCMUS.": "Lattice-based cryptography (LWE), post-quantum. Took the Lattice-based Cryptography course at HCMUS.",
+ "Mở Cipher Lab →": "Open Cipher Lab →",
+ "DỰ ÁN": "PROJECT",
+ "Đồng sáng lập & Trưởng ban Chuyên môn, 06/06/2026 – 12/12/2026 (hết nhiệm kỳ).": "Co-Founder & Head of Content, 06/06/2026 – 12/12/2026 (term ended).",
+ "CLB": "CLUB",
+ "Vật Lý+": "Physics+",
+ "Ban Chuyên môn, THPT Chuyên Trần Đại Nghĩa, 10/2021 – 08/2026.": "Academic Board, Tran Dai Nghia High School for the Gifted, 10/2021 – 08/2026.",
+ "KẾT NỐI": "CONNECT",
+ "Facebook của Quân": "Quân's Facebook",
+ "25/10/2026 → nay": "25/10/2026 → present",
+ "30/09/2026 → nay": "30/09/2026 → present",
+ "đã qua": "past",
+ "Đoàn Trường Phổ thông Năng khiếu, ĐHQG-HCM": "Youth Union, High School for the Gifted, VNU-HCM",
+ "Trưởng BTC": "Head of the Organizing Committee",
+ "Lễ hội truyền thống khối Tin PTNK 2026 – 2027": "PTNK Informatics Traditional Festival 2026 – 2027",
+ "Cố vấn": "Advisor",
+ "CLB The Horizon · PTNK Reading Club": "The Horizon Club · PTNK Reading Club",
+ "Đồng sáng lập & Trưởng ban Chuyên môn (Head CM)": "Co-Founder & Head of Content (Head CM)",
+ "Turtle Up Project · hết nhiệm kỳ": "Turtle Up Project · term ended",
+ "Uỷ viên Ban Chấp hành Đoàn Trường": "Executive Committee Member of the Youth Union",
+ "Thành viên Ban Chuyên môn": "Member, Academic Board",
+ "Câu lạc bộ Vật Lý+ · THPT Chuyên Trần Đại Nghĩa": "Physics+ Club · Tran Dai Nghia High School for the Gifted",
+ "Màu Cảm Xúc": "Màu Cảm Xúc (Colors of Emotion)",
+ "Thuật toán": "Algorithm",
+ "Đầu vào": "Input",
+ "(ví dụ, bạn sửa được)": "(example, feel free to edit)",
+ "Dịch chuyển:": "Shift:",
+ "Chiều": "Direction",
+ "Mã hoá": "Encrypt",
+ "Giải mã": "Decrypt",
+ "Kết quả": "Result",
+ "Lọc ảnh theo nhóm": "Filter photos by group",
+ "Tất cả": "All",
+ "Học thuật": "Academic",
+ "Đoàn & trường": "Union & school",
+ "Tình nguyện": "Volunteering",
+ "Khối Tin": "Informatics class",
+ "Xem ảnh lớn": "Enlarged photo view",
+ "Đóng": "Close",
+ "Ảnh trước": "Previous photo",
+ "Ảnh sau": "Next photo",
+ "Liên hệ Quân": "Contact Quân",
+ "Mở Facebook ↗": "Open Facebook ↗",
+ "Gửi email": "Send email",
+ "Gọi điện": "Call",
+ "Chữ cái đầu P L M Q viết bằng hex": "Initials P L M Q written in hex",
+ "UIT Algo Bootcamp tại VNG Campus": "UIT Algo Bootcamp at VNG Campus",
+ "Lễ khai mạc tập huấn thuật toán, UIT": "Opening ceremony of the algorithm training, UIT",
+ "Trại huấn luyện thuật toán": "Algorithm training camp",
+ "Đại hội đại biểu Đoàn trường": "School Youth Union Delegates' Congress",
+ "Hội trại truyền thống · cuộc thi PTNK's Got Style 2026": "Traditional camp · PTNK's Got Style 2026 contest",
+ "BTC Clubday 2026": "Clubday 2026 Organizing Committee",
+ "Sự kiện PTNK's Got Style": "PTNK's Got Style event",
+ "Hội Xuân: Thời báo Xuân Xưa": "Spring Festival: “Thời báo Xuân Xưa” (Old Spring Times)",
+ "CTV Thi thử TS10 PTNK 2026": "Volunteer, PTNK Grade 10 mock exam 2026",
+ "Kỷ niệm 30 năm thành lập PTNK (1996–2026)": "30th anniversary of PTNK (1996–2026)",
+ "CLB Vật Lý+": "Physics+ Club",
+ "Ngày Nhà giáo Việt Nam 20-11-2025": "Vietnamese Teachers' Day, 20-11-2025",
+ "CTV Hỗ trợ điểm thi TS10 PTNK 2026": "Volunteer, PTNK Grade 10 exam site support 2026",
+ "Lễ ra quân Tình nguyện hè 2026, ĐHQG-HCM": "Summer Volunteer 2026 launch ceremony, VNU-HCM",
+ "Hoạt động “Hành trình mở khoá tiện ích số”, Phường Vĩnh Hội · 19/06/2026": "“Digital Utilities Unlocking Journey” activity, Vĩnh Hội Ward · 19/06/2026",
+ "Hoạt động “Phòng thí nghiệm số”, Phường An Đông · 03/07/2026": "“Digital Lab” activity, An Đông Ward · 03/07/2026",
+ "Thăm hỏi và tặng quà cựu chiến binh năm 2026": "Visiting and giving gifts to veterans, 2026",
+ "Thăm Mái Ấm Thiện Duyên, Củ Chi": "Visit to Thiện Duyên Shelter, Củ Chi",
+ "Chúng mình là khối chuyên Tin (2025–2028)": "We are the Informatics class (2025–2028)",
+ "Lễ tổng kết · tập thể lớp 10 Tin, khoá 2025–2028": "Year-end ceremony · Grade 10 Informatics class, cohort 2025–2028",
+ "Lớp 10 Tin mừng 8/3": "Grade 10 Informatics celebrating March 8",
+ "Lớp 10 Tin dịp Tết": "Grade 10 Informatics at Tết",
+ "Sạp Tin 8-bit · Lễ hội mừng xuân 2026": "Informatics 8-bit stall · Spring Festival 2026",
+ "Chuyến đi Địa đạo Củ Chi": "Trip to the Củ Chi Tunnels",
+ "Ngày Phụ nữ Việt Nam cùng lớp": "Vietnamese Women's Day with the class",
+ "Ngày Nhà giáo Việt Nam 20-11-2025 · 10 Tin": "Vietnamese Teachers' Day 20-11-2025 · 10 Tin"
+};
+  var HTMLD = {"lead": "<b>Deputy Secretary of the Youth Union, High School for the Gifted, VNU-HCM</b>. Informatics major, studying <b>cryptography</b>."};
+  var META_EN = "Phạm Lê Minh Quân: Deputy Secretary of the Youth Union, High School for the Gifted (VNU-HCM), Informatics major, studying cryptography.";
+  var RX = [[/^Xem lớn: (.*)$/, 'View larger: $1'], [/^Chứng chỉ (.*)$/, 'Certificate $1']];
+  function tr(str){
+    var k = str.trim(); if (!k) return null;
+    if (Object.prototype.hasOwnProperty.call(DICT, k)) return DICT[k];
+    for (var i = 0; i < RX.length; i++) if (RX[i][0].test(k)) return k.replace(RX[i][0], RX[i][1]);
+    return null;
+  }
+  var tNodes = [], tAttrs = [], tHtml = [];
+  (function(){
+    var w = document.createTreeWalker(document.body, NodeFilter.SHOW_TEXT, {acceptNode: function(n){
+      var p = n.parentNode;
+      if (!p || /^(SCRIPT|STYLE|TEXTAREA)$/.test(p.nodeName) || p.closest('[data-noi18n],[data-i18n]')) return NodeFilter.FILTER_REJECT;
+      return NodeFilter.FILTER_ACCEPT;
+    }});
+    var n; while ((n = w.nextNode())){
+      var en = tr(n.nodeValue);
+      if (en !== null) tNodes.push({n: n, vi: n.nodeValue, en: n.nodeValue.replace(n.nodeValue.trim(), en)});
+    }
+    document.querySelectorAll('[alt],[aria-label],[title]').forEach(function(el){
+      if (el.closest('[data-noi18n]') && el.id !== 'lang') return;
+      if (el.id === 'lang') return;
+      ['alt','aria-label','title'].forEach(function(a){
+        if (!el.hasAttribute(a)) return;
+        var v = el.getAttribute(a), en = tr(v);
+        if (en !== null) tAttrs.push({el: el, a: a, vi: v, en: en});
+      });
+    });
+    document.querySelectorAll('[data-i18n]').forEach(function(el){
+      tHtml.push({el: el, vi: el.innerHTML, en: HTMLD[el.dataset.i18n]});
+    });
+  })();
+  var descMeta = document.querySelector('meta[name=description]'), descVi = descMeta && descMeta.content;
+  var langBtn = document.getElementById('lang');
+  var SAMPLE = {vi: 'Chào PTNK, mình là Quân', en: "Hi PTNK, I'm Quân"};
+  function setLang(l){
+    var prev = LANG; LANG = l;
+    tNodes.forEach(function(x){ x.n.nodeValue = l === 'en' ? x.en : x.vi; });
+    tAttrs.forEach(function(x){ x.el.setAttribute(x.a, l === 'en' ? x.en : x.vi); });
+    tHtml.forEach(function(x){ x.el.innerHTML = l === 'en' && x.en ? x.en : x.vi; });
+    document.documentElement.lang = l;
+    if (descMeta) descMeta.content = l === 'en' ? META_EN : descVi;
+    langBtn.dataset.cur = l;
+    if (inp.value === SAMPLE[prev === 'en' ? 'en' : 'vi'] || inp.value === SAMPLE.vi || inp.value === SAMPLE.en) inp.value = SAMPLE[l];
+    apply(); run();
+  }
+  langBtn.addEventListener('click', function(){
+    var l = LANG === 'en' ? 'vi' : 'en';
+    try { localStorage.setItem('lang', l); } catch (e) {}
+    setLang(l);
+  });
+  if (LANG === 'en') setLang('en');
 })();
 </script>
 
