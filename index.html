@@ -69,6 +69,12 @@ h1{margin:14px 0 0;font:800 clamp(40px,7.2vw,84px)/.98 var(--display);letter-spa
 h1 .dec{display:block}
 .lead{margin:20px 0 0;font-size:18px;color:var(--muted);max-width:46ch;text-wrap:pretty}
 .lead b{color:var(--ink);font-weight:600}
+.en{display:block;font-style:italic;font-weight:400;color:var(--muted);opacity:.85}
+.lead .en{font-size:15px;margin-top:6px}
+.id-rows b .en{font-size:12px;font-weight:400}
+.tile h3 .en{font-size:13.5px;font-weight:400;margin-top:3px}
+.log .role .en{font-size:14px;font-weight:400}
+.log .org .en{font-size:13px}
 .cta{display:flex;gap:10px;flex-wrap:wrap;margin-top:28px}
 .btn{display:inline-flex;align-items:center;gap:8px;padding:12px 20px;border-radius:12px;font-weight:600;font-size:15px;text-decoration:none;border:1px solid var(--line);background:var(--surface);transition:transform .15s,border-color .15s}
 .btn:hover{transform:translateY(-2px);border-color:var(--gold)}
@@ -275,7 +281,7 @@ footer .mono{color:var(--code)}
       <div>
         <div class="kicker"><span>Đoàn</span><span>×</span><span>Chuyên Tin</span><span>×</span><span>Mật mã</span></div>
         <h1 id="name" aria-label="Phạm Lê Minh Quân"><span class="dec" aria-hidden="true">Phạm Lê Minh Quân</span></h1>
-        <p class="lead"><b>Phó Bí thư Đoàn trường</b> Phổ thông Năng khiếu, học <b>chuyên Tin</b>, nghiên cứu <b>mật mã học</b>.</p>
+        <p class="lead"><b>Phó Bí thư Đoàn Trường Phổ thông Năng khiếu, ĐHQG-HCM</b>, học <b>chuyên Tin</b>, nghiên cứu <b>mật mã học</b>.<span class="en" lang="en">Deputy Secretary of the Youth Union, High School for the Gifted, VNU-HCM</span></p>
         <div class="cta">
           <a class="btn primary" href="#vai-tro">Xem vai trò</a>
           <a class="btn" href="#lab">Thử Cipher Lab</a>
@@ -295,7 +301,7 @@ footer .mono{color:var(--code)}
             <span class="star" title="Đoàn viên"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5l2.9 6.1 6.6.8-4.9 4.6 1.3 6.6L12 17.3l-5.9 3.3 1.3-6.6L2.5 9.4l6.6-.8z"/></svg></span>
           </div>
           <div class="id-rows">
-            <div><span>Chức vụ</span><b>Phó Bí thư Đoàn trường</b></div>
+            <div><span>Chức vụ</span><b>Phó Bí thư Đoàn Trường<span class="en" lang="en">Deputy Secretary of the Youth Union</span></b></div>
             <div><span>Trường</span><b>Phổ thông Năng khiếu</b></div>
             <div><span>Chuyên</span><b>Tin học</b></div>
             <div><span>Khoá</span><b>2025–2028</b></div>
@@ -312,7 +318,7 @@ footer .mono{color:var(--code)}
       <div class="bento">
         <a class="tile t-doan" href="https://doantruongptnk.dpdns.org/top" target="_blank" rel="noopener">
           <div class="tag">ĐOÀN</div>
-          <h3>Phó Bí thư Đoàn trường PTNK</h3>
+          <h3>Phó Bí thư Đoàn Trường PTNK<span class="en" lang="en">Deputy Secretary of the Youth Union, High School for the Gifted, VNU-HCM</span></h3>
           <p>Từ Uỷ viên Ban Chấp hành (11/2025) lên Phó Bí thư (10/2026). Làm việc cùng đoàn viên ở đại hội, hội trại và các hoạt động của trường.</p>
           <div class="big">
             <div><b>XXVII</b><span>Đại hội đại biểu</span></div>
@@ -335,12 +341,12 @@ footer .mono{color:var(--code)}
         <div class="tile t-tu">
           <div class="tag">DỰ ÁN</div>
           <h3>Turtle Up Project</h3>
-          <p>Co-Founder &amp; Head CM, 06/06/2026 – 12/12/2026 (hết nhiệm kỳ).</p>
+          <p>Đồng sáng lập &amp; Trưởng ban Chuyên môn, 06/06/2026 – 12/12/2026 (hết nhiệm kỳ).<span class="en" lang="en">Co-Founder &amp; Head of Content, 06/06/2026 – 12/12/2026 (term ended).</span></p>
         </div>
         <div class="tile t-vl">
           <div class="tag">CLB</div>
           <h3>Vật Lý+</h3>
-          <p>Ban Chuyên môn, THPT Chuyên Trần Đại Nghĩa, 10/2021 – 08/2026.</p>
+          <p>Ban Chuyên môn, THPT Chuyên Trần Đại Nghĩa, 10/2021 – 08/2026.<span class="en" lang="en">Academic Board, Tran Dai Nghia High School for the Gifted, 10/2021 – 08/2026.</span></p>
         </div>
         <a class="tile t-fb" href="https://www.facebook.com/quan.pham.916931/" target="_blank" rel="noopener">
           <div class="tag">KẾT NỐI</div>
@@ -355,13 +361,13 @@ footer .mono{color:var(--code)}
     <div class="wrap">
       <div class="sec-head"><span class="path">~/hoat-dong</span><h2>Hành trình hoạt động</h2><span class="sec-note">Theo mục Giới thiệu trên Facebook</span></div>
       <ol class="log">
-        <li class="next"><div class="when"><span class="ref next">NEXT</span><br>2027</div><div><div class="role">Trưởng Ban Tổ chức</div><div class="org">Lễ hội truyền thống khối Tin 2027</div></div></li>
-        <li class="now"><div class="when"><span class="ref">HEAD</span><br>25/10/2026 → nay</div><div><div class="role">Phó Bí thư Đoàn trường</div><div class="org">Đoàn trường Phổ thông Năng khiếu, ĐHQG-HCM</div></div></li>
-        <li class="now"><div class="when"><span class="ref">HEAD</span><br>30/09/2026 → nay</div><div><div class="role">Cố vấn</div><div class="org">CLB The Horizon · PTNK Reading Club</div></div></li>
-        <li><div class="when"><span class="ref dim">merged</span><br>06/06/2026 → 12/12/2026</div><div><div class="role">Co-Founder &amp; Head CM</div><div class="org">Turtle Up Project · hết nhiệm kỳ</div></div></li>
-        <li><div class="when"><span class="ref dim">merged</span><br>02/11/2025 → 25/10/2026</div><div><div class="role">Uỷ viên Ban Chấp hành Đoàn trường</div><div class="org">Đoàn trường Phổ thông Năng khiếu, ĐHQG-HCM</div></div></li>
-        <li><div class="when"><span class="ref dim">merged</span><br>10/2021 → 08/2026</div><div><div class="role">Thành viên Ban Chuyên môn</div><div class="org">Câu lạc bộ Vật Lý+ · THPT Chuyên Trần Đại Nghĩa</div></div></li>
-        <li><div class="when"><span class="ref dim">merged</span><br>đã qua</div><div><div class="role">Cố vấn</div><div class="org">Màu Cảm Xúc</div></div></li>
+        <li class="next"><div class="when"><span class="ref next">NEXT</span><br>2026 – 2027</div><div><div class="role">Trưởng BTC<span class="en" lang="en">Head of the Organizing Committee</span></div><div class="org">Lễ hội truyền thống khối Tin PTNK 2026 – 2027<span class="en" lang="en">PTNK Informatics Traditional Festival 2026 – 2027</span></div></div></li>
+        <li class="now"><div class="when"><span class="ref">HEAD</span><br>25/10/2026 → nay</div><div><div class="role">Phó Bí thư Đoàn Trường<span class="en" lang="en">Deputy Secretary of the Youth Union</span></div><div class="org">Đoàn Trường Phổ thông Năng khiếu, ĐHQG-HCM<span class="en" lang="en">Youth Union, High School for the Gifted, VNU-HCM</span></div></div></li>
+        <li class="now"><div class="when"><span class="ref">HEAD</span><br>30/09/2026 → nay</div><div><div class="role">Cố vấn<span class="en" lang="en">Advisor</span></div><div class="org">CLB The Horizon · PTNK Reading Club<span class="en" lang="en">The Horizon Club · PTNK Reading Club</span></div></div></li>
+        <li><div class="when"><span class="ref dim">merged</span><br>06/06/2026 → 12/12/2026</div><div><div class="role">Đồng sáng lập &amp; Trưởng ban Chuyên môn (Head CM)<span class="en" lang="en">Co-Founder &amp; Head of Content (Head CM)</span></div><div class="org">Turtle Up Project · hết nhiệm kỳ<span class="en" lang="en">Term ended</span></div></div></li>
+        <li><div class="when"><span class="ref dim">merged</span><br>02/11/2025 → 25/10/2026</div><div><div class="role">Uỷ viên Ban Chấp hành Đoàn Trường<span class="en" lang="en">Executive Committee Member of the Youth Union</span></div><div class="org">Đoàn Trường Phổ thông Năng khiếu, ĐHQG-HCM<span class="en" lang="en">Youth Union, High School for the Gifted, VNU-HCM</span></div></div></li>
+        <li><div class="when"><span class="ref dim">merged</span><br>10/2021 → 08/2026</div><div><div class="role">Thành viên Ban Chuyên môn<span class="en" lang="en">Member, Academic Board</span></div><div class="org">Câu lạc bộ Vật Lý+ · THPT Chuyên Trần Đại Nghĩa<span class="en" lang="en">Physics+ Club · Tran Dai Nghia High School for the Gifted</span></div></div></li>
+        <li><div class="when"><span class="ref dim">merged</span><br>đã qua</div><div><div class="role">Cố vấn<span class="en" lang="en">Advisor</span></div><div class="org">Màu Cảm Xúc<span class="en" lang="en">Màu Cảm Xúc (Colors of Emotion)</span></div></div></li>
       </ol>
     </div>
   </section>
