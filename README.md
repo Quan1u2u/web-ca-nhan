@@ -4,8 +4,8 @@ Trang tĩnh (HTML/CSS/JS thuần), không cần build.
 
 ## Cấu trúc
 - `index.html`: toàn bộ trang
-- `img/`, `img/t/`: ảnh gốc và ảnh thu nhỏ
-- `favicon.svg`, `404.html`, `robots.txt`
+- `img/`, `img/t/`: ảnh WebP gốc (tối đa 1400px) và ảnh thu nhỏ (600px)
+- `favicon.svg`, `apple-touch-icon.png`, `og.jpg` (ảnh xem trước khi chia sẻ), `404.html`, `robots.txt`, `sitemap.xml`
 - `_headers`: header bảo mật và cache (Cloudflare Pages)
 - `wrangler.jsonc`, `.assetsignore`: dùng khi deploy bằng Wrangler / Workers
 

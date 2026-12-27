@@ -1,2 +1,3 @@
 User-agent: *
 Allow: /
+Sitemap: https://web-ca-nhan.ptnk.workers.dev/sitemap.xml
